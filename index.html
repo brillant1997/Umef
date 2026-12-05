@@ -3,9 +3,101 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Umef</title>
+    <meta name="theme-color" content="#f8f6f1">
+    <meta name="description" content="Maison Sépia — une cuisine de saison, généreuse et locale, au cœur de Lyon.">
+    <title>Maison Sépia — Cuisine de saison à Lyon</title>
     <link rel="stylesheet" href="./index.css">
 </head>
 <body>
+    <header class="site-header">
+        <a class="wordmark" href="#" aria-label="Maison Sépia, accueil">maison<span> sépia</span></a>
+        <nav class="main-nav" aria-label="Navigation principale">
+            <a href="#histoire">Notre maison</a>
+            <a href="#menu">La carte</a>
+            <a href="#infos">Nous trouver</a>
+        </nav>
+        <a class="header-reservation" href="mailto:bonjour@maisonsepia.fr?subject=Réservation">Réserver une table <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+        <section class="hero" aria-labelledby="hero-title">
+            <img class="hero-image" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=2200&q=85" alt="Une table élégamment dressée dans un restaurant chaleureux">
+            <div class="hero-shade"></div>
+            <div class="hero-content">
+                <p class="eyebrow">Restaurant de quartier · Lyon 2<sup>e</sup></p>
+                <h1 id="hero-title">Le goût des<br><em>bons moments.</em></h1>
+                <p class="hero-copy">Une cuisine vivante, des produits d’ici et une grande table où l’on se sent chez soi.</p>
+                <a class="button button-light" href="#menu">Découvrir la maison <span aria-hidden="true">↓</span></a>
+            </div>
+            <p class="hero-note">Cuisine de saison, faite avec cœur.</p>
+        </section>
+
+        <section class="intro section-wrap" id="histoire">
+            <div class="intro-label"><span class="asterisk" aria-hidden="true">✳</span><p>Une maison<br>à partager</p></div>
+            <div class="intro-copy">
+                <p class="eyebrow">Bienvenue chez nous</p>
+                <h2>De belles choses,<br><em>tout simplement.</em></h2>
+                <p>Chez Maison Sépia, les saisons donnent le ton. On cuisine ce que les producteurs nous apportent, on prend le temps de bien faire et surtout, on garde toujours une place pour les amis.</p>
+                <a class="text-link" href="#infos">Un peu plus sur notre maison <span aria-hidden="true">→</span></a>
+            </div>
+            <figure class="intro-photo">
+                <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1000&q=85" alt="Ambiance chaleureuse et lumineuse à table">
+                <figcaption>La vie est plus belle autour d’une table.</figcaption>
+            </figure>
+        </section>
+
+        <section class="menu-section" id="menu">
+            <div class="section-wrap">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">Au fil des saisons</p>
+                        <h2>À table, <em>c’est prêt.</em></h2>
+                    </div>
+                    <p>Une carte courte, inspirée du marché<br>et renouvelée au gré des saisons.</p>
+                </div>
+                <div class="dish-grid">
+                    <article class="dish-card">
+                        <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=900&q=85" alt="Plat de légumes de saison colorés">
+                        <div class="dish-details"><div><p class="dish-category">Pour commencer</p><h3>Le marché du jour</h3></div><span class="dish-price">12 €</span></div>
+                        <p class="dish-description">Légumes rôtis, crème aux herbes, pain grillé.</p>
+                    </article>
+                    <article class="dish-card">
+                        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85" alt="Assiette de saison joliment dressée">
+                        <div class="dish-details"><div><p class="dish-category">Le plat maison</p><h3>La belle assiette</h3></div><span class="dish-price">22 €</span></div>
+                        <p class="dish-description">Selon l’inspiration du chef et l’arrivage du matin.</p>
+                    </article>
+                    <article class="dish-card">
+                        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=85" alt="Dessert maison aux fruits frais">
+                        <div class="dish-details"><div><p class="dish-category">Pour finir</p><h3>La douceur du moment</h3></div><span class="dish-price">9 €</span></div>
+                        <p class="dish-description">Fruits de saison, biscuit tendre et crème légère.</p>
+                    </article>
+                </div>
+                <p class="menu-footnote">Le menu change souvent, les bons moments restent.</p>
+            </div>
+        </section>
+
+        <section class="reservation-banner">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=2000&q=85" alt="" aria-hidden="true">
+            <div class="reservation-shade"></div>
+            <div class="reservation-content">
+                <p class="eyebrow">On vous garde une place ?</p>
+                <h2>Votre table<br><em>vous attend.</em></h2>
+                <a class="button button-light" href="mailto:bonjour@maisonsepia.fr?subject=Réservation">Réserver maintenant <span aria-hidden="true">↗</span></a>
+            </div>
+        </section>
+    </main>
+
+    <footer id="infos">
+        <div class="footer-top">
+            <a class="wordmark footer-wordmark" href="#">maison<span> sépia</span></a>
+            <p>Des saisons dans l’assiette,<br>de la joie autour de la table.</p>
+            <a class="text-link" href="mailto:bonjour@maisonsepia.fr">bonjour@maisonsepia.fr <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="footer-bottom">
+            <span>18 rue des Marronniers, 69002 Lyon</span>
+            <span>Mar–sam · 12h–14h &amp; 19h–22h</span>
+            <span>© Maison Sépia 2025</span>
+        </div>
+    </footer>
 </body>
 </html>
